@@ -1,0 +1,13 @@
+{
+  "name": "human-match",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HUMAN MATCH - jeu de puzzle HTML5 / Android",
+  "scripts": {
+    "test": "node tests/engine.test.js",
+    "build:web": "node scripts/build.js web",
+    "build:crazygames": "node scripts/build.js crazygames",
+    "build:android": "node scripts/build.js android && npx cap sync android",
+    "build:android:release": "node scripts/build.js android --release && npx cap sync android"
+  }
+}
